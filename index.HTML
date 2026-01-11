@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic To-Do Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📝 To-Do Web App</h1>
+        <p>Organize your daily tasks efficiently</p>
+    </header>
+
+    <div class="container">
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Enter a new task">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="task-section">
+            <h2>⏳ Pending Tasks</h2>
+            <ul id="pendingTasks"></ul>
+        </div>
+
+        <div class="task-section completed">
+            <h2>✅ Completed Tasks</h2>
+            <ul id="completedTasks"></ul>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 | Basic To-Do Web App | HTML, CSS & JavaScript
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

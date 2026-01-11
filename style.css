@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #528f92;
+    color: #333;
+}
+
+header {
+    background-color: #4a7653;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgb(128, 74, 74);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.add-task {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.add-task input {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.add-task button {
+    padding: 12px 20px;
+    background-color: #4a6cf7;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.add-task button:hover {
+    background-color: #3b5be0;
+}
+
+.task-section {
+    margin-bottom: 30px;
+}
+
+.task-section h2 {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f9f9f9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-info {
+    max-width: 70%;
+}
+
+.task-time {
+    font-size: 12px;
+    color: #666;
+}
+
+.buttons button {
+    margin-left: 5px;
+    padding: 5px 8px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.complete-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.edit-btn {
+    background-color: #ffc107;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.completed li {
+    background-color: #e6ffe6;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e9ecff;
+    font-size: 14px;
+}
